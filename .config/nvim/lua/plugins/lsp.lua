@@ -117,7 +117,7 @@ return {
         jsonls = {},
         bashls = {},
         dockerls = {},
-        phpactor = {},
+        intelephense = {},
         julials = {},
       }
 
